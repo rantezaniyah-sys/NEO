@@ -1,4 +1,4 @@
-# NEO (x0.0.0v)
+# NEO (pre0.0.0v)
 
 This tool is for devs making something like a game using python.
 It's still under devolpment and is experamental.
@@ -12,3 +12,7 @@ Use installer.sh to get python 3.13 or anything NEO uses
 1. database version: x0.0.0v
 2. audio version: x0.0.0v
 3. graphics version: x0.0.0v
+
+## version hstory:
+1. stable: none
+2. unstable:pre0.0.0v
