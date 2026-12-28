@@ -17,4 +17,6 @@ else
   exit 1
 fi
 
+python -m pip install pygame==2.6.1 PyOpenGL==3.1.9
+
 rm "$INSTALLER"
