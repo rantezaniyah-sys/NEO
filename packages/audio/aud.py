@@ -1,10 +1,10 @@
-import pygame
+from pygame import mixer
 
 class sound:
   def __init__(self, audio_file):
     self.audio_file = audio_file
-    pygame.mixer.init()
-    self.sound = pygame.mixer.Sound(audio_file)
+    mixer.init()
+    self.sound = mixer.Sound(audio_file)
     pass
   def play(self):
     self.sound.play()
