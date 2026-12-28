@@ -3,6 +3,9 @@ class Database:
     self.columns = columns
     self.data = []
     pass
+  def insert_column(self, column):
+    self.columns[column] = None
+    pass
   def insert_data(self, column, data):
     if column not in self.columns:
       raise ValueError(f"Unknown column: {column}")
